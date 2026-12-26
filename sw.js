@@ -1,5 +1,5 @@
 /* Made by site-src/build_site.py. Do not edit by hand. */
-const CACHE = 'techbasics-3994687acb';
+const CACHE = 'techbasics-4783d485c4';
 const FILES = [
 "./",
 "css/app.css",
@@ -11,6 +11,7 @@ const FILES = [
 "icons/icon-512.png",
 "index.html",
 "lessons.bin",
+"lock.txt",
 "manifest.webmanifest"
 ];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
