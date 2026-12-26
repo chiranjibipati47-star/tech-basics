@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tech Basics</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eaeaea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/app.css">
+<style>.locked .tabs,.locked .tools{display:none}.tick{display:flex;align-items:center;gap:12px;min-height:48px;font-weight:500}.tick input{width:26px;height:26px;min-height:0;padding:0;flex:none}</style>
+</head>
+<body class="locked">
+<header class="top"><a href="#home">Tech Basics</a><div class="tools"><button id="size" aria-label="Change text size">Aa</button><button id="mode" aria-label="Use dark mode"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></div></header>
+<main id="view"><p class="head wrap">One moment…</p></main>
+<nav class="tabs" aria-label="Main"><a href="#words"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Words</a><div><a href="#home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 9.5h16M8 14h5"/></svg>Lessons</a><svg class="neck" viewBox="0 0 14 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q7 31 14 22V48Q7 39 0 48Z"/></svg><a href="#cards"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="12" height="14" rx="2.5"/><path d="M9 3.5h8.5A2.5 2.5 0 0 1 20 6v10"/></svg>Cards</a></div><a href="#progress"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v8M12 5v14M19 12v6" stroke-width="3.6"/></svg>Progress</a></nav>
+<div id="sheet" class="sheet" role="dialog" aria-label="Word meaning" hidden><div><strong id="sw"></strong><p id="sm"></p><button id="sx">Close</button></div></div>
+<script src="gate.js"></script>
+</body>
+</html>
